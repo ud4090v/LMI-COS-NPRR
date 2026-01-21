@@ -1,0 +1,16 @@
+{
+  "generator-ui5-library": {
+    "libraryname": "core",
+    "namespace": "lmco.ces",
+    "framework": "SAPUI5",
+    "frameworkVersion": "1.86.3",
+    "author": "Breslavets, Sergey",
+    "newdir": true,
+    "namespaceURI": "lmco/ces",
+    "librarynamespace": "lmco.ces.core",
+    "librarynamespaceURI": "lmco/ces/core",
+    "librarybasepath": "../../../",
+    "frameworklowercase": "sapui5",
+    "setupCompleted": true
+  }
+}

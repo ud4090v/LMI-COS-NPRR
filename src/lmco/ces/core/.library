@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<library xmlns="http://www.sap.com/sap.ui.library.xsd">
+	<name>lmco.ces.core</name>
+	<vendor>Breslavets, Sergey</vendor>
+	<version>${version}</version>
+	<copyright>${copyright}</copyright>
+	<title>core</title>
+	<documentation>LM CES Core UI Library</documentation>
+	<dependencies>
+		<dependency>
+			<libraryName>sap.ui.core</libraryName>
+		</dependency>
+	</dependencies>
+</library>
